@@ -1,0 +1,63 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Student Dashboard</title>
+	<link rel = "stylesheet" href = "{% static 'core/css/dashboard.css' %}">
+
+
+</head>
+<body>
+<div class='dashboard-card'>
+	
+	<h2>Welcome, {{student.name}}</h2>
+	<p><b>Roll Number : </b> {{student.rollno}}</p>
+	<p><b>Student Class: </b> {{student.student_class}}</p>
+	<p><b>Student Section: </b> {{student.section}}</p>
+	<p><b>Student Result: </b> {{result.result_status}}</p>
+	
+</div>
+<div class="result-table-container">
+    <h3>Subject-wise Result</h3>
+
+    <table class="result-table">
+        <thead>
+            <tr>
+                <th >Subject</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Chemistry</td>
+                <td>{{ result.chemistry }}</td>
+            </tr>
+            <tr>
+                <td>Maths</td>
+                <td>{{ result.maths }}</td>
+            </tr>
+            <tr>
+                <td>Physics</td>
+                <td>{{ result.physics }}</td>
+            </tr>
+            <tr>
+                <td>Java</td>
+                <td>{{ result.java }}</td>
+            </tr>
+            <tr>
+                <td>DCCN</td>
+                <td>{{ result.dccn }}</td>
+            </tr>
+            <tr class="total-row">
+                <td><strong>Total</strong></td>
+                <td><strong>{{ result.total }}</strong></td>
+            </tr>
+            <tr class="grade-row">
+                <td><strong>Grade</strong></td>
+                <td><strong>{{ result.grade }}</strong></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+</body>
+</html>

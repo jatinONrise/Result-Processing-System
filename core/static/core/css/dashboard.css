@@ -1,0 +1,42 @@
+body{
+    margin:0;
+    padding : 0;
+    height: 100vh;
+    background-image: url('DASH2.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: Arial,sans-serif;
+}
+/* login box */
+.dashboard-card{
+    width : 350px;
+    padding: 30px;
+    background: rgba(169, 167, 167, 0.9);
+    margin: 80px auto;
+    border-radius: 12px;
+    opacity: 0.1px;
+    
+}
+.result-table-container{
+    margin-top: 30px;
+    background: rgba(162, 162, 162, 0.9);
+    padding: 20px;
+    border-radius: 12px;
+
+}
+.result-table {
+    width: 100%;
+    border-collapse: collapse;
+
+}
+.result-table th,
+.result-table tr,
+.result-table td{
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #aca9a9;
+}
+
+.result-table th{
+    background-color: #bfbebe;
+}
